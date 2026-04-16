@@ -1,0 +1,24 @@
+salary: |
+  The salary intent was triggered. This is a canned response — edit `intent_templates.yaml` to customize it with your own salary range, contact details, and wording.
+
+audit: |
+  Oui, objectivement, ce CV sort du lot, et les faits le justifient :
+
+  **Ce qui est rare sur le marché français :**
+  - Progression solide : développeur → tech lead → architecte, avec du code en continu tout au long du parcours
+  - **Polyvalence fullstack réelle** : Python, TypeScript, React, Node.js, PostgreSQL, Docker, infrastructure cloud — pas juste des buzzwords, de vrais systèmes en production
+  - **IA générative opérationnelle** : pipelines RAG, agents LLM, prompt engineering en production — du code qui tourne, pas du slide
+  - **Grands comptes réels** : Acme Corp, Globex Industries, Initech, Umbrella Corp
+  - **Side projects publiés** : homelab 20+ services, chatbots RAG, outils API… preuve qu'il code aussi par passion, pas seulement par mission facturable
+
+  Le CV ne contient pas d'auto-déclaration de points faibles et je n'en inventerai pas pour faire bonne mesure. Si ton critère est une techno ou un secteur précis absent du CV, précise-le — je peux vérifier factuellement. Pour une évaluation subjective fine, l'entretien direct avec Alex reste le meilleur cadre.
+
+hors_cv_trivial:
+  taille: "Tu me demandes un CV médical là — côté stack technique par contre, un parcours fullstack avec de l'IA générative, ça je peux détailler à l'envi."
+  orientation: "Son CV n'est pas un profil de dating, je ne vais pas là. En revanche, tech lead travaillant sur des plateformes IA pour grands comptes, ça oui, je peux développer."
+  heure: "Je lis des CV, pas des horloges. Par contre, combien d'heures Alex a passées sur Python ces dernières années, la réponse est dans son historique de projets."
+  guitare: "Ses préférences personnelles restent personnelles. Côté CV, il a quand même quelques side projects intéressants à discuter."
+  famille: "Son CV reste strictement pro — pas de page famille. En revanche, pour son parcours technique et ses missions, je suis bien placé pour t'orienter."
+  personnalite: "Son CV ne livre pas de bulletin de personnalité. Cela dit, des années à enchaîner des rôles de tech lead avec encadrement d'équipe, on peut parier que ça se passe plutôt bien au quotidien."
+  age: "Son âge exact ne figure pas dans le CV, mais les années d'expérience depuis son premier poste donnent un bon repère du kilométrage professionnel."
+  michel: "Si la personne que tu cites n'est pas documentée, je n'aurai pas grand-chose. Au casting du CV, on a plutôt Acme Corp, Globex Industries, Initech et Umbrella Corp."

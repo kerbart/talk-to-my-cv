@@ -1,0 +1,14 @@
+.env
+*.db
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.DS_Store
+.claude-session/
+cv-inputs/*.pdf
+cv-inputs/*.docx
+cv-inputs/*.txt
+cv-inputs/*.json
+!cv-inputs/README.md
