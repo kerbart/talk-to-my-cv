@@ -24,8 +24,8 @@ and can be adapted to OpenAI, Mistral, or any streaming-capable API.
 ## Quick start
 
 ```bash
-git clone <repo>
-cd <repo>
+git clone https://github.com/kerbart/talk-to-my-cv.git
+cd talk-to-my-cv
 cp .env.example .env          # set your ANTHROPIC_KEY
 docker compose up -d           # build + start
 python3 seed_all.py            # seed the demo profile (Alex Martin)
